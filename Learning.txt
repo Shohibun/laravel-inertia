@@ -1,0 +1,25 @@
+SetUp Laravel Inertia
+- Start laragon
+- install: composer create-project laravel/laravel laravel-inertia
+- cd laravel-inertia 
+- Update file .env
+- install: composer require laravel/breeze --dev
+- install: php artisan breeze:install
+- (Memilih framework)
+- run: npm run dev 
+- run: php artisan serve
+
+
+Process Application
+- php artisan make:migration add_column_photo_user_table --table=users
+  - make:migration itu untuk migrasi database 
+  - add_column_photo_user_table itu untuk nama file 
+  - --table itu untuk memperbarui table yang sudah ada 
+  - --create itu untuk membuat table baru 
+  - users adalah nama table 
+  - Note: ini adalah cara yang benar dalam memperbarui atau menambah table, daripada kita merubah langsung di codingan
+
+
+Run application
+ - Terminal 1 = npm run dev 
+ - Terminal 2 = php artisan serve
